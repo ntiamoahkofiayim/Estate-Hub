@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="EstateHub Realty — quality homes, apartments and land for sale and rent in Ghana, plus our latest development projects. Find your dream home with a trusted local expert." />
+    <meta property="og:title" content="EstateHub — Homes for Sale & Rent" />
+    <meta property="og:description" content="Quality homes for sale and rent, plus our latest development projects — presented by the EstateHub Realty team." />
+    <meta
+      property="og:image"
+      content="/logo-full.png"
+      type="image/png"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EstateHub" />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:site" content="@estatehub" />
+    <meta property="twitter:title" content="EstateHub — Homes for Sale & Rent" />
+    <meta property="twitter:description" content="Quality homes for sale and rent, plus our latest development projects — presented by the EstateHub Realty team." />
+    <meta
+      property="twitter:image"
+      content="/logo-full.png"
+      type="image/png"
+    />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <title>EstateHub — Homes for Sale & Rent</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      try {
+        var stored = localStorage.getItem('estatehub-theme');
+        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+    <script type="module" src="/src/react-app/main.tsx"></script>
+  </body>
+</html>

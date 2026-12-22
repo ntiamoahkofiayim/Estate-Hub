@@ -1,0 +1,13 @@
+name = "estatehub-worker"
+main = "./src/worker/index.ts"
+compatibility_date = "2025-06-17"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "estatehub_db"
+database_id = "0b2aba33-709e-458c-b1f2-c27903f9c123"
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "estate-media"
